@@ -1,8 +1,12 @@
-# An MCP-based Chatbot
+# ESP32S3 Robot Main
+
+An ESP32-based XiaoZhi AI chatbot and robot firmware project with MCP support.
 
 (English | [中文](README_zh.md) | [日本語](README_ja.md))
 
 ## Introduction
+
+This repository is used to maintain the `ESP32S3-Robot-MAIN` project on GitHub. It contains the XiaoZhi firmware source, board support files, assets, and build scripts.
 
 👉 [Human: Give AI a camera vs AI: Instantly finds out the owner hasn't washed hair for three days【bilibili】](https://www.bilibili.com/video/BV1bpjgzKEhd/)
 
@@ -11,6 +15,8 @@
 As a voice interaction entry, the XiaoZhi AI chatbot leverages the AI capabilities of large models like Qwen / DeepSeek, and achieves multi-terminal control via the MCP protocol.
 
 <img src="docs/mcp-based-graph.jpg" alt="Control everything via MCP" width="320">
+
+For day-to-day repository updates, see [docs/git-workflow_zh.md](docs/git-workflow_zh.md).
 
 ## Version Notes
 

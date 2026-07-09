@@ -1,8 +1,12 @@
-# An MCP-based Chatbot
+# ESP32S3 Robot Main
+
+一个基于 ESP32 的小智 AI 聊天机器人 / 机器人固件仓库，支持 MCP 多端控制。
 
 （中文 | [English](README.md) | [日本語](README_ja.md)）
 
 ## 介绍
+
+这个仓库用于维护 GitHub 上的 `ESP32S3-Robot-MAIN` 项目，包含小智固件源码、开发板适配、资源文件和构建脚本。
 
 👉 [人类：给 AI 装摄像头 vs AI：当场发现主人三天没洗头【bilibili】](https://www.bilibili.com/video/BV1bpjgzKEhd/)
 
@@ -11,6 +15,8 @@
 小智 AI 聊天机器人作为一个语音交互入口，利用 Qwen / DeepSeek 等大模型的 AI 能力，通过 MCP 协议实现多端控制。
 
 <img src="docs/mcp-based-graph.jpg" alt="通过MCP控制万物" width="320">
+
+仓库后续更新和提交方式见 [docs/git-workflow_zh.md](docs/git-workflow_zh.md)。
 
 ### 版本说明
 
